@@ -1,0 +1,25 @@
+# Keep the repository limited to reviewed source, tests and documentation.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/tools/**/*.cs
+!/tools/**/*.csproj
+!/tools/**/*.md
+!/tests/**/*.cs
+!/tests/**/*.csproj
+!/tests/**/*.md
+**/bin/
+**/obj/
+**/.vs/
+**/.env*
+/output/
+/references/
+/private/
+/footage/
+/artifacts/
+/build/
+!/settings/opening-audit.json
+!/settings/source.json

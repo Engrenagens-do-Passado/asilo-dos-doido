@@ -1,0 +1,10 @@
+{
+  "selection": "FE_NewGame",
+  "configEncoding": "latin1",
+  "configRelativePath": "BmGame/Config/DefaultGame.ini",
+  "packageRelativeRoot": "BmGame/CookedPC",
+  "expectedVersion": 576,
+  "expectedLicensee": 21,
+  "candidateClassPrefixes": ["SeqEvent", "SeqAct", "Sequence", "Interp"],
+  "excludedPathMarkers": ["backup", "backups", "bak", "old", "archive"]
+}

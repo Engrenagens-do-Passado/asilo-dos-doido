@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "arkham-asylum",
+      "name": "Batman Arkham Asylum GOTY",
+      "relativeRoot": null,
+      "appId": 35140,
+      "expectedExtensions": [
+        ".upk",
+        ".umap",
+        ".u"
+      ],
+      "bulkExtensions": [
+        ".tfc"
+      ],
+      "expectedRevisions": [
+        {
+          "version": 576,
+          "licensee": 21,
+          "byteOrder": "LE"
+        }
+      ]
+    }
+  ]
+}
